@@ -1,0 +1,73 @@
+<style>
+  body { font-family: 'Segoe UI', sans-serif; margin:0; padding:0; background:#f8f9fa; color:#333; }
+  header { background:#1a3c5e; color:white; padding:15px 40px; display:flex; justify-content:space-between; align-items:center; }
+  .logo { font-size:28px; font-weight:bold; }
+  nav a { color:white; margin-left:25px; text-decoration:none; font-weight:500; }
+  .hero { background:linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1600') center/cover; 
+          color:white; text-align:center; padding:140px 20px; }
+  .hero h1 { font-size:52px; margin:0; }
+  .hero p { font-size:24px; margin:20px 0; }
+  .btn { background:#e67e22; color:white; padding:16px 40px; font-size:20px; border:none; border-radius:8px; cursor:pointer; text-decoration:none; display:inline-block; margin-top:20px; }
+  .btn:hover { background:#d35400; }
+  .section { padding:80px 40px; max-width:1200px; margin:auto; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:30px; }
+  .card { background:white; padding:30px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.1); text-align:center; }
+  .card h3 { color:#1a3c5e; }
+  footer { background:#1a3c5e; color:white; text-align:center; padding:40px; }
+</style>
+
+<header>
+  <div class="logo">Ψηφιακή Δραχμή</div>
+  <nav>
+    <a href="#home">Αρχική</a>
+    <a href="#start">Ξεκίνα</a>
+    <a href="#vaults">Τα Vault μου</a>
+    <a href="#klirwseis">Κληρώσεις</a>
+    <a href="#manifesto">Μανιφέστο</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Η Δραχμή Ζει Ξανά</h1>
+  <p>Ψηφιοποίησε τα νομίσματά σου – κράτα τα εσύ, απόλαυσε την αξία τους στο blockchain</p>
+  <a href="#start" class="btn">ΞΕΚΙΝΗΣΕ ΤΩΡΑ</a>
+</div>
+
+<div class="section">
+  <h2 style="text-align:center; color:#1a3c5e;">Πώς Λειτουργεί</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>1. Καταχώρησε το Vault σου</h3>
+      <p>Ανέβασε φωτογραφίες και στοιχεία των νομισμάτων σου. Κράτα τα φυσικά στο σπίτι σου.</p>
+    </div>
+    <div class="card">
+      <h3>2. Περίμενε την επόμενη φάση</h3>
+      <p>Κάθε 1–3 μήνες γίνεται κλήρωση ή μαζικό minting για όσους έχουν δηλώσει.</p>
+    </div>
+    <div class="card">
+      <h3>3. Πάρε τα Tokens σου</h3>
+      <p>1:1 βάσει των νομισμάτων σου + μικρό αρχικό bonus για τους πρώτους.</p>
+    </div>
+  </div>
+</div>
+
+<div class="section" id="start" style="background:#f1f5f9; text-align:center;">
+  <h2>Ξεκίνα την καταχώρησή σου</h2>
+  <p style="font-size:20px; margin:30px 0;">Σύνδεσε το πορτοφόλι σου και ανέβασε τα πρώτα σου νομίσματα.</p>
+  <button class="btn" onclick="alert('Σύνδεση πορτοφολιού – έτοιμο σύντομα!')">Σύνδεση Wallet & Καταχώρηση</button>
+  <p style="margin-top:20px; font-size:14px;">Προτείνεται: Χρησιμοποίησε την εφαρμογή <strong>CoinSnap</strong> για γρήγορη αναγνώριση.</p>
+</div>
+
+<div class="section">
+  <h2 style="text-align:center;">Στατιστικά (σύντομα live)</h2>
+  <div class="grid">
+    <div class="card"><h3>Καταχωρημένα νομίσματα</h3><p>0</p></div>
+    <div class="card"><h3>Ενεργά Vaults</h3><p>0</p></div>
+    <div class="card"><h3>Tokens σε κυκλοφορία</h3><p>0 / 1.152.000.000</p></div>
+  </div>
+</div>
+
+<footer>
+  <p>Ψηφιακή Δραχμή © 2026 | Self-custody • Δίκαιη κατανομή • Χωρίς κεντρικό έλεγχο</p>
+  <p><a href="#" style="color:#e67e22;">Μανιφέστο</a> • <a href="#" style="color:#e67e22;">FAQ</a> • <a href="#" style="color:#e67e22;">Επικοινωνία</a></p>
+</footer>
